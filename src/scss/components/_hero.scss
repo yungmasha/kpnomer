@@ -1,0 +1,20 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.hero{position:relative;color:#fff}
+.hero__bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(90%);}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,14,26,0.55),rgba(2,14,26,0.4));}
+.hero .container{position:relative;z-index:1}
+.hero__content{display:grid;grid-template-columns:1.1fr 0.9fr;gap:$gap;align-items:end;min-height:520px;padding-top:56px;padding-bottom:24px}
+.hero__title{font-weight:800;line-height:1.05;letter-spacing:-0.02em;@include clamp(font-size, 28px, 58px);}
+.hero__text{color:#e4eef5;max-width:520px;margin-top:14px}
+.hero__actions{margin-top:$gap}
+.hero__media{display:flex;justify-content:flex-end;align-items:flex-end}
+.hero__search{margin-top:20px;grid-column:1 / -1}
+
+.video-card{ @include card; position:relative;color:$color-text}
+.video-card--floating{box-shadow:$shadow-lg;transform:translateY(40px)}
+.video-card__thumb{width:360px;height:220px;background-size:cover;background-position:center}
+.video-card__play{ @include button-reset; position:absolute;top:12px;left:12px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.92);box-shadow:$shadow-sm}
+.video-card__triangle{width:0;height:0;border-left:12px solid $color-primary;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:4px}
+.video-card__caption{position:absolute;left:16px;bottom:14px;color:#fff;font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.35)}

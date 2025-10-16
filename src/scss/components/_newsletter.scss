@@ -1,0 +1,14 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.newsletter{position:relative;color:#fff;margin:$gap-xl 0;border-radius:$radius-lg;overflow:hidden}
+.newsletter__bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(90%)}
+.newsletter::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,14,26,0.35),rgba(2,14,26,0.75))}
+.newsletter__inner{position:relative;z-index:1;padding:72px 0;display:grid;gap:$gap}
+.newsletter__title{font-weight:800; @include clamp(font-size, 22px, 36px)}
+.newsletter__text{max-width:560px;color:#e4eef5}
+.newsletter__form{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:12px;align-items:end;max-width:820px}
+.form__field{display:flex;flex-direction:column;gap:6px}
+.form__label{font-size:12px;opacity:.9}
+.form__input{height:44px;border-radius:10px;border:0;padding:0 12px}
+.form__submit{grid-column:-2/-1}

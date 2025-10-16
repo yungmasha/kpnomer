@@ -1,0 +1,17 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.featured{padding:$gap-xl 0}
+.featured__grid{display:grid;grid-template-columns:1.35fr 0.65fr;gap:$gap}
+.story{position:relative;border-radius:$radius-lg;overflow:hidden;min-height:420px}
+.story__media{position:absolute;inset:0;background-size:cover;background-position:center}
+.story__overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;gap:10px;background:linear-gradient(180deg,rgba(0,0,0,0.0) 32%, rgba(0,0,0,0.6) 100%);color:#fff}
+.story__tag{align-self:flex-start;background:$color-accent;color:#fff;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.story__title{font-size:28px;font-weight:800;max-width:520px}
+.story__excerpt{color:#e4eef5;max-width:540px}
+.sidebar{background:#314954;color:#fff;border-radius:$radius-lg;padding:28px}
+.sidebar__title{font-weight:800;margin-bottom:12px}
+.list__item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.list__item:last-child{border-bottom:0}
+.list__title{font-weight:600}
+.list__meta{color:#cfe0ea;font-size:14px}

@@ -1,0 +1,8 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.button{ @include button-reset; height:44px; padding:0 18px; border-radius:10px; font-weight:600; transition:transform $transition-fast, background $transition-fast, box-shadow $transition-fast; }
+.button--primary{background:$color-primary;color:#fff;box-shadow:$shadow-sm}
+.button--primary:hover{background:$color-primary-dark;transform:translateY(-1px);box-shadow:$shadow-md}
+.button--ghost{background:rgba(255,255,255,0.2);color:#fff;border:1px solid rgba(255,255,255,0.5)}
+.button--icon{background:$color-primary;color:#fff;border-top-left-radius:0;border-bottom-left-radius:0}

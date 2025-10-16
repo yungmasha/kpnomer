@@ -1,0 +1,30 @@
+@use 'variables' as *;
+
+@mixin container {
+  width: 100%;
+  max-width: $container-width;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@mixin clamp($property, $min, $max) {
+  #{$property}: clamp(#{$min}, 1.2vw + #{$min}, #{$max});
+}
+
+@mixin button-reset {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@mixin card {
+  background: $color-white;
+  border-radius: $radius-base;
+  overflow: hidden;
+  box-shadow: $shadow-sm;
+}

@@ -1,0 +1,6 @@
+@use '../utils/variables' as *;
+
+.search{position:relative;display:flex;align-items:center;gap:0;background:$color-white;border-radius:$radius-base;box-shadow:$shadow-lg;padding:6px;max-width:720px;width:100%}
+.search__input{flex:1;border:0;border-radius:$radius-base;padding:14px 14px 14px 16px;outline:none}
+.search__button{width:44px;height:44px;border-radius:$radius-base;margin-left:6px}
+.search__cta{margin-left:auto}
