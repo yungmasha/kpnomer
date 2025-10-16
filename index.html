@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Magazine</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="public/css/main.css" />
+  </head>
+  <body class="page">
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__container">
+        <a class="header__logo" href="#">MTRAVEL</a>
+        <nav class="nav header__nav" aria-label="Главное меню">
+          <button class="nav__toggle" aria-controls="menu" aria-expanded="false">☰</button>
+          <ul class="nav__list" id="menu">
+            <li class="nav__item"><a class="nav__link" href="#videos">Видео</a></li>
+            <li class="nav__item"><a class="nav__link" href="#stories">Истории</a></li>
+            <li class="nav__item"><a class="nav__link" href="#inspirations">Вдохновение</a></li>
+            <li class="nav__item"><a class="nav__link" href="#subscribe">Подписка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop');"></div>
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Mother Earth Hosts Our Travels</h1>
+          <p class="hero__text">Гид по самым красивым местам планеты и вдохновляющим историям путешественников.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#">Buy the book</a>
+          </div>
+        </div>
+        <div class="hero__search search">
+          <form class="search__form" role="search">
+            <input class="search__input" type="search" placeholder="Search stories" />
+            <button class="button button--ghost search__button" type="submit">🔍</button>
+          </form>
+        </div>
+        <a class="hero__video" href="#">
+          <img class="hero__video-thumb" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop" alt="video" />
+          <span class="hero__video-play">▶</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Tiles -->
+    <section class="section tiles" aria-labelledby="tiles-title">
+      <div class="container">
+        <h2 class="section-title" id="tiles-title">Become A Travel Pro In One Easy Lesson</h2>
+        <div class="tiles__grid">
+          <article class="card card--tile">
+            <img class="card__image" src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?q=80&w=800&auto=format&fit=crop" alt="Snowy mountains" />
+            <h3 class="card__title">A Guide To Rocky Mountain Vacations</h3>
+          </article>
+          <article class="card card--tile">
+            <img class="card__image" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=800&auto=format&fit=crop" alt="Sea" />
+            <h3 class="card__title">Vacation Home Rental Success</h3>
+          </article>
+          <article class="card card--tile">
+            <img class="card__image" src="https://images.unsplash.com/photo-1505764706515-aa95265c5abc?q=80&w=800&auto=format&fit=crop" alt="Castle" />
+            <h3 class="card__title">Visit Medieval Castles</h3>
+          </article>
+          <article class="card card--tile">
+            <img class="card__image" src="https://images.unsplash.com/photo-1500534311517-5f0e5d6ec8f9?q=80&w=800&auto=format&fit=crop" alt="Greece" />
+            <h3 class="card__title">Greek Islands You Must See</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Stories -->
+    <section class="featured" id="stories">
+      <div class="container featured__container">
+        <figure class="featured__media">
+          <img class="featured__image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop" alt="Lake" />
+          <figcaption class="featured__caption">
+            <span class="tag">Travel Tips</span>
+            <h3 class="featured__title">How To Fly A Private Jet On Your Next Trip</h3>
+            <a class="button button--light" href="#">Read article</a>
+          </figcaption>
+        </figure>
+        <aside class="featured__panel">
+          <h3 class="featured__panel-title">Featured Stories</h3>
+          <ul class="story-list">
+            <li class="story-list__item">
+              <a class="story-list__link" href="#">Do A Sporting Stag Do In Amsterdam</a>
+            </li>
+            <li class="story-list__item">
+              <a class="story-list__link" href="#">From Vietnam To Cancun And Every Adventure In Between</a>
+            </li>
+            <li class="story-list__item">
+              <a class="story-list__link" href="#">Six Unique Ideas And A Plan For Your City Break</a>
+            </li>
+            <li class="story-list__item">
+              <a class="story-list__link" href="#">New Ideas For A Low Cost Vacation</a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Videos -->
+    <section class="section videos" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <h2 class="section-title" id="videos-title">Featured Videos</h2>
+        <p class="section-subtitle">Собрание лучших роликов из нашего сообщества путешественников.</p>
+        <div class="videos__grid">
+          <a class="card card--video" href="#">
+            <img class="card__image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Sea" />
+            <span class="card__play">▶</span>
+            <h3 class="card__title">Speed Boats In Maldives</h3>
+          </a>
+          <a class="card card--video card--video-lg" href="#">
+            <img class="card__image" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1200&auto=format&fit=crop" alt="Greece" />
+            <span class="card__play">▶</span>
+            <h3 class="card__title">A Guide To Rocky Mountain Vacations</h3>
+          </a>
+          <a class="card card--video" href="#">
+            <img class="card__image" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=800&auto=format&fit=crop" alt="Desert" />
+            <span class="card__play">▶</span>
+            <h3 class="card__title">Sand Boarding In Sahara</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="subscribe">
+      <div class="newsletter__bg" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600&auto=format&fit=crop');"></div>
+      <div class="container newsletter__container">
+        <div class="newsletter__content">
+          <h2 class="newsletter__title">Sign Up Our Newsletter</h2>
+          <p class="newsletter__text">Лучшие статьи и гиды 2 раза в месяц. Только полезное и вдохновляющее.</p>
+        </div>
+        <form class="form newsletter__form">
+          <label class="form__field">
+            <span class="form__label">Email</span>
+            <input class="form__input" type="email" placeholder="you@example.com" required />
+          </label>
+          <label class="form__field">
+            <span class="form__label">Имя</span>
+            <input class="form__input" type="text" placeholder="Ваше имя" />
+          </label>
+          <label class="form__field">
+            <span class="form__label">Телефон</span>
+            <input class="form__input" type="tel" placeholder="+7 (___) ___-__-__" />
+          </label>
+          <button class="button button--primary form__submit" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Inspirations -->
+    <section class="section inspirations" id="inspirations" aria-labelledby="insp-title">
+      <div class="container">
+        <h2 class="section-title" id="insp-title">Inspirations</h2>
+        <p class="section-subtitle">Идеи маршрутов, подборки мест и короткие заметки редакции.</p>
+        <div class="inspirations__grid">
+          <article class="card card--post card--wide">
+            <img class="card__image" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop" alt="Forest" />
+            <h3 class="card__title">A Guide To Rocky Mountain Vacations</h3>
+          </article>
+          <article class="card card--post">
+            <img class="card__image" src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=900&auto=format&fit=crop" alt="Barcelona" />
+            <h3 class="card__title">Traveling To Barcelona</h3>
+          </article>
+          <article class="card card--post">
+            <img class="card__image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=900&auto=format&fit=crop" alt="Beach" />
+            <h3 class="card__title">Party Jokes Startling But Unnecessary</h3>
+          </article>
+          <article class="card card--post">
+            <img class="card__image" src="https://images.unsplash.com/photo-1500534311517-5f0e5d6ec8f9?q=80&w=900&auto=format&fit=crop" alt="Mountains" />
+            <h3 class="card__title">Maui By Air The Best Way Around The Island</h3>
+          </article>
+          <article class="card card--post card--quote">
+            <img class="card__image" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=900&auto=format&fit=crop" alt="Quote bg" />
+            <h3 class="card__title">Man cannot discover new oceans unless he has the courage to lose sight of the shore.</h3>
+          </article>
+          <article class="card card--post">
+            <img class="card__image" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=900&auto=format&fit=crop" alt="Bridge" />
+            <h3 class="card__title">Walking In The Jungle</h3>
+          </article>
+          <article class="card card--post card--wide">
+            <img class="card__image" src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=1200&auto=format&fit=crop" alt="Sea" />
+            <h3 class="card__title">A Guide To Rocky Mountain Vacations</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4 class="footer__title">Company</h4>
+            <ul class="footer__list">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Team</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__title">Information</h4>
+            <ul class="footer__list">
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Support</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Guides</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__title">Legal</h4>
+            <ul class="footer__list">
+              <li><a href="#">Terms</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Cookies</a></li>
+            </ul>
+          </div>
+          <div class="footer__col footer__col--subscribe">
+            <h4 class="footer__title">Subscribe now</h4>
+            <form class="footer__subscribe">
+              <input class="footer__input" type="email" placeholder="Your email" />
+              <button class="button button--primary footer__button" type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span class="footer__copy">© 2025 MTravel Magazine</span>
+          <nav class="footer__legal">
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

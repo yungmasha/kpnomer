@@ -1,0 +1,13 @@
+@use '../abstracts/variables' as *;
+.featured{padding-block:$space-64;background:linear-gradient(180deg,#f8fafc, #f1f5f9)}
+.featured__container{display:grid;grid-template-columns:2fr 1fr;gap:$space-24;align-items:stretch}
+.featured__media{position:relative;margin:0;border-radius:$radius-lg;overflow:hidden}
+.featured__image{height:100%;width:100%;object-fit:cover}
+.featured__caption{position:absolute;inset:auto auto 0 0;padding:$space-24;color:$color-white;background:linear-gradient(0deg,rgba(0,0,0,.55),rgba(0,0,0,0));}
+.featured__title{margin:$space-8 0 $space-16;font-size:$fs-700}
+.tag{display:inline-block;background:$color-accent;color:$color-white;padding:4px 10px;border-radius:999px;font-size:$fs-200}
+.featured__panel{background:$color-panel;color:$color-white;border-radius:$radius-lg;padding:$space-24}
+.featured__panel-title{margin:0 0 $space-16}
+.story-list__item+.story-list__item{margin-top:$space-12}
+.story-list__link{color:rgba(255,255,255,.9)}
+@media (max-width:$bp-lg){.featured__container{grid-template-columns:1fr}}

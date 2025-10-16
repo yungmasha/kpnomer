@@ -1,0 +1,6 @@
+@use '../abstracts/variables' as *;
+.button{display:inline-flex;align-items:center;justify-content:center;gap:$space-8;padding:$space-12 $space-20;border-radius:$radius-md;border:1px solid transparent;cursor:pointer;transition:.2s ease-in-out;background:$color-surface;color:$color-white;box-shadow:$shadow-sm}
+.button--primary{background:$color-primary;color:$color-dark}
+.button--light{background:$color-white;color:$color-text}
+.button--ghost{background:transparent;border-color:rgba(255,255,255,.6);color:$color-white}
+.button:hover{transform:translateY(-1px);box-shadow:$shadow-md}

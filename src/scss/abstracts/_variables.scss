@@ -1,0 +1,51 @@
+// Color palette
+$color-bg: #0f1f2b;
+$color-surface: #1e2f3b;
+$color-panel: #2f4653;
+$color-primary: #5fb3b3; // teal
+$color-accent: #ff6b5f; // coral
+$color-text: #0e2431;
+$color-muted: #6a7b87;
+$color-white: #ffffff;
+$color-dark: #0b1620;
+
+// Typography
+$font-base: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+$font-display: 'Playfair Display', Georgia, serif;
+$fs-100: 12px;
+$fs-200: 14px;
+$fs-300: 16px;
+$fs-400: 18px;
+$fs-500: 20px;
+$fs-600: 24px;
+$fs-700: 30px;
+$fs-800: 38px;
+$fs-900: 48px;
+
+// Spacing scale
+$space-2: 2px;
+$space-4: 4px;
+$space-8: 8px;
+$space-12: 12px;
+$space-16: 16px;
+$space-20: 20px;
+$space-24: 24px;
+$space-32: 32px;
+$space-40: 40px;
+$space-48: 48px;
+$space-64: 64px;
+$space-80: 80px;
+
+// Layout
+$container-max: 1200px;
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+$shadow-sm: 0 6px 18px rgba(0,0,0,.08);
+$shadow-md: 0 10px 28px rgba(0,0,0,.14);
+
+// Breakpoints
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;

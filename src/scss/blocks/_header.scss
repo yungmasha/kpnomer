@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as *;
+.header{position:sticky;top:0;z-index:50;background:$color-white;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.header__container{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.header__logo{font-weight:800;letter-spacing:1px}
+.nav__toggle{display:none}
+.nav__list{display:flex;gap:$space-24}
+.nav__link{color:$color-muted}
+@media (max-width:$bp-md){
+  .nav__toggle{display:block;background:transparent;border:0;font-size:$fs-700}
+  .nav__list{display:none}
+}
