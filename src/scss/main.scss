@@ -1,0 +1,15 @@
+@use 'abstracts/variables' as *;
+@use 'base/reset';
+@use 'base/typography';
+@use 'layout/container';
+@use 'blocks/button';
+@use 'blocks/header';
+@use 'blocks/hero';
+@use 'blocks/tiles';
+@use 'blocks/featured';
+@use 'blocks/videos';
+@use 'blocks/newsletter';
+@use 'blocks/inspirations';
+@use 'blocks/footer';
+
+.page{scroll-behavior:smooth}

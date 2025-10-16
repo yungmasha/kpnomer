@@ -1,0 +1,17 @@
+@use '../abstracts/variables' as *;
+.hero{position:relative;color:$color-white;padding-block:$space-64}
+.hero__bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.7)}
+.hero__container{position:relative;display:grid;grid-template-columns:1fr 320px;grid-template-areas:'content video' 'search video';gap:$space-24;align-items:end}
+.hero__content{grid-area:content;max-width:620px}
+.hero__text{color:rgba(255,255,255,.85);margin:0 0 $space-24}
+.hero__actions{display:flex;gap:$space-16}
+.hero__search{grid-area:search}
+.search__form{display:flex;background:rgba(255,255,255,.9);backdrop-filter:saturate(120%);border-radius:$radius-lg;overflow:hidden}
+.search__input{flex:1;padding:$space-16;border:0;background:transparent}
+.search__button{border-left:1px solid rgba(0,0,0,.08)}
+.hero__video{grid-area:video;position:relative;border-radius:$radius-lg;overflow:hidden;box-shadow:$shadow-md}
+.hero__video-thumb{height:100%;object-fit:cover}
+.hero__video-play{position:absolute;inset:auto auto 16px 16px;background:rgba(0,0,0,.5);padding:$space-8 $space-12;border-radius:$radius-sm}
+@media (max-width:$bp-lg){
+  .hero__container{grid-template-columns:1fr;grid-template-areas:'content' 'video' 'search'}
+}

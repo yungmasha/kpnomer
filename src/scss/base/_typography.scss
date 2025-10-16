@@ -1,0 +1,5 @@
+@use '../abstracts/variables' as *;
+/* Typography */
+.h1,.hero__title{font-family:$font-display;font-size:$fs-900;line-height:1.05;margin:0 0 $space-16}
+.section-title{font-family:$font-display;font-size:$fs-800;line-height:1.15;margin:0 0 $space-16;color:$color-text}
+.section-subtitle{max-width:720px;color:$color-muted;margin:0 auto $space-40;text-align:center}

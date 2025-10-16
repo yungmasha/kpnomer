@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as *;
+.footer{background:#0e1822;color:rgba(255,255,255,.85);padding-block:$space-64}
+.footer__container{display:flex;flex-direction:column;gap:$space-40}
+.footer__cols{display:grid;grid-template-columns:repeat(4,1fr);gap:$space-24}
+.footer__title{margin:0 0 $space-12}
+.footer__list a{color:rgba(255,255,255,.7)}
+.footer__col--subscribe .footer__subscribe{display:flex;gap:$space-12}
+.footer__input{flex:1;padding:$space-12;border-radius:$radius-sm;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:#fff}
+.footer__bottom{display:flex;align-items:center;justify-content:space-between;gap:$space-16;border-top:1px solid rgba(255,255,255,.1);padding-top:$space-16}
+@media (max-width:$bp-lg){.footer__cols{grid-template-columns:1fr 1fr}.footer__bottom{flex-direction:column;align-items:flex-start}}
+@media (max-width:$bp-sm){.footer__cols{grid-template-columns:1fr}}
