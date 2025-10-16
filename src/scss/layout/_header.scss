@@ -1,0 +1,10 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,0.7);backdrop-filter:saturate(160%) blur(8px);border-bottom:1px solid rgba(15,31,53,0.06)}
+.header__inner{display:flex;align-items:center;gap:$gap;min-height:64px}
+.header__logo{font-weight:800;letter-spacing:0.08em}
+.nav{display:flex;gap:20px;margin-left:auto}
+.nav__link{color:$color-muted;padding:10px 6px;border-radius:8px;transition:color $transition-fast, background $transition-fast}
+.nav__link:hover,.nav__link--active{color:$color-text;background:rgba(79,164,171,0.12)}
+.header__cta{margin-left:10px}

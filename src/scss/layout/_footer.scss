@@ -1,0 +1,13 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.footer{background:#0f1f35;color:#d2dee7;margin-top:$gap-xl}
+.footer__top{ @include container; display:grid;grid-template-columns:repeat(4,1fr);gap:$gap;padding:48px 20px}
+.footer__heading{font-weight:700;margin-bottom:12px;color:#fff}
+.footer__list li{margin:8px 0}
+.footer__col--subscribe{justify-self:end}
+.footer__form{display:flex;gap:10px}
+.footer__input{background:#142943;border:0;border-radius:8px;padding:12px 14px;color:#fff;min-width:240px}
+.footer__button{padding:12px 14px}
+.footer__bottom{border-top:1px solid rgba(255,255,255,0.1);padding:18px 0}
+.footer__copy{ @include container; color:#9bb2c2; font-size:14px}
